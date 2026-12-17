@@ -4,7 +4,7 @@ TEXT = 'Formula: [Name], [specific result] for [similar company] in [timeframe]?
 
 
 def main() -> None:
-    out = Path("/output/entry.txt")
+    out = Path("/output") / "entry.txt"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_bytes(TEXT.encode("utf-8") + bytes([10]))
 
